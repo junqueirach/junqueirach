@@ -44,7 +44,7 @@ Not everything here is AI. I am a civil engineer by training, and one older proj
 
 ## Off the clock
 
-Two hobbies where I build for people I know: my own film library, and my mother-in-law's embroidery. They sit apart from the professional pipeline above.
+Things I build for myself and for people I know: my own film library, my mother-in-law's embroidery, and my daily bus. They sit apart from the professional pipeline above.
 
 ### 🎬 My own media library
 
@@ -74,9 +74,15 @@ My mother-in-law embroiders a lot, and I watch the same difficulties come back: 
 | **Catalog and viewer** (was PES Viewer) | All your embroidery designs, from the PC's folders and USB sticks, in one catalog with search, favourites, tags and duplicates. Opens PES and about 40 other formats and shows how a design is stitched: every stitch, colour, trim and jump, the stitching order, the time, the thread used and whether it fits your hoop. The original file is never changed. |
 | **Generator** (was PES Generator) | Turns images and names into embroidery files ready for the machine, with a card, the stitching time and a warning when something needs checking; joins designs, converts between 48 file types and copies to the machine's USB stick checking its hoops. The automatic stitching works best for flat-colour drawings and logos and is weaker for photos, so a test stitch on scrap fabric is always advised. |
 
+### 🚌 Pünktli: when my bus really leaves
+
+My bus is always late, and I would rather not wait for it in the cold. **[Pünktli](https://github.com/junqueirach/puenktli)** (v0.3.1) is a tiny always-on-top desktop window for Swiss public transport: it shows the *real*, live departure time of my next bus, tram or train (the operators' predictions, from the open data of transport.opendata.ch), counts down to it with my walking time, and turns orange when it is time to leave. It follows a trip from A to B with the fastest change, or chosen lines at a stop, and the tray icon shows the minutes left. Windows and Linux downloads in Releases, updates from the app. About 2,500 lines of Python, 2 releases.
+
+<p align="center"><img src="https://github.com/junqueirach/puenktli/raw/main/docs/widget-mixed.png" alt="Pünktli at Zürich Oerlikon: a tram, a bus and a train with their real departure times and countdowns" width="413"></p>
+
 ## Tech
 
-Python · Tkinter · WASAPI audio capture · Whisper · MarkItDown · Docling · ffmpeg · yt-dlp · pysubs2 · Claude API · Claude Code agents · Markdown pipelines · RAG concepts · Kodi/Plex NFO and XML metadata · pytest · GitHub Actions CI · PyInstaller and Nuitka Windows builds
+Python · Tkinter · WASAPI audio capture · Whisper · MarkItDown · Docling · ffmpeg · yt-dlp · pysubs2 · Claude API · Claude Code agents · Markdown pipelines · RAG concepts · Kodi/Plex NFO and XML metadata · Swiss public transport open data · pytest · GitHub Actions CI · PyInstaller and Nuitka builds for Windows and Linux
 
 ## Get in touch
 

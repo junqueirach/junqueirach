@@ -13,6 +13,21 @@ I have spent nearly two decades developing, financing and delivering hydropower,
 
 <p align="center"><img src="assets/pipeline.png" alt="From expert knowledge to private AI" width="900"></p>
 
+## Power systems on a map
+
+Two free public websites that show how a country's power system works, from public data. They come straight from my day job: these are the questions I ask when I look at an energy market. Nothing to install, no account, no cookies. Built with Claude, like the tools below.
+
+| Site | What it shows |
+|---|---|
+| 🇧🇷 **Atlas SIN** · [open the site](https://junqueirach.github.io/atlas-sin/en/) · [code](https://github.com/junqueirach/atlas-sin) | Brazil's interconnected power system: live generation and flows between regions, reservoirs, spot price and marginal cost, wind and solar curtailment since 2021, plants, lines and substations, and blackouts since 2007. In Portuguese, English and Spanish |
+| 🇨🇭 **Netzatlas** · [open the site](https://junqueirach.github.io/netzatlas/en/) · [code](https://github.com/junqueirach/netzatlas) | Switzerland's power system, day by day: generation by source, storage lakes against every year since 2000, exchange with the neighbours, price, winter imports, cantons, plants, lines and substations. In German, French, Italian and English |
+
+Every figure carries its source and its date. When data is missing, the page says so and never fills the gap with a guess.
+
+| Atlas SIN | Netzatlas |
+|---|---|
+| [![Atlas SIN: plants and grid in Brazil](https://github.com/junqueirach/atlas-sin/raw/main/docs/images/plants-en.png)](https://junqueirach.github.io/atlas-sin/en/?tab=plants) | [![Netzatlas: plants, lines and substations in Switzerland](https://github.com/junqueirach/netzatlas/raw/main/docs/images/grid-en.png)](https://junqueirach.github.io/netzatlas/en/?tab=grid) |
+
 ## Projects
 
 All tools were built with Claude (Anthropic) as coding partner. I write the requirements, test on real data and iterate. Every earlier version is kept in each repo's `archive/` folder.
@@ -82,7 +97,7 @@ My bus is always late, and I would rather not wait for it in the cold. **[Pünkt
 
 ## Tech
 
-Python · Tkinter · WASAPI audio capture · Whisper · MarkItDown · Docling · ffmpeg · yt-dlp · pysubs2 · Claude API · Claude Code agents · Markdown pipelines · RAG concepts · Kodi/Plex NFO and XML metadata · Swiss public transport open data · pytest · GitHub Actions CI · PyInstaller and Nuitka builds for Windows and Linux
+Python · Tkinter · WASAPI audio capture · Whisper · MarkItDown · Docling · ffmpeg · yt-dlp · pysubs2 · Claude API · Claude Code agents · Markdown pipelines · RAG concepts · Kodi/Plex NFO and XML metadata · Swiss public transport open data · TypeScript · Svelte · d3-geo and SVG maps · ONS, CCEE, EPE and SFOE energy data · pytest · GitHub Actions CI · GitHub Pages · PyInstaller and Nuitka builds for Windows and Linux
 
 ## Get in touch
 

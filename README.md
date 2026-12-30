@@ -15,7 +15,7 @@ I have spent nearly two decades developing, financing and delivering hydropower,
 
 ## Power systems on a map
 
-Two free public websites that show how a country's power system works, from public data. They come straight from my day job: these are the questions I ask when I look at an energy market. Nothing to install, no account, no cookies. Built with Claude, like the tools below.
+Two free public websites that show how a country's power system works, from public data. They bring the two sides of my work together: energy and software. Nothing to install, no account, no cookies. Built with Claude, like the tools below.
 
 | Site | What it shows |
 |---|---|
